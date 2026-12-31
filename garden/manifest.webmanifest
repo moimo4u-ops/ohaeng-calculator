@@ -1,0 +1,17 @@
+{
+  "id": "/ohaeng-calculator/garden/",
+  "name": "오행 정원",
+  "short_name": "오행 정원",
+  "description": "오행에 맞는 반려식물을 골라 키우는 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F1E3",
+  "theme_color": "#F6F1E3",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

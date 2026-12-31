@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>오행 정원 | 사주식물</title>
+<meta name="claude:search" content="목·화·토·금·수 기운에 맞는 반려식물을 골라 키우는 한국어 미니 게임이에요. 화분 자리를 정하고, 흙을 만져 보고, 물을 주며 다 자랄 때까지 돌봐요. 창가 풍경과 화분을 그린 그림책 같은 화면의 식물 키우기 시뮬레이션이에요.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="오행에 맞는 반려식물을 골라 키워 보세요. 흙을 만져 보고 물을 주다 보면 진짜 관리법이 손에 익어요.">
+<meta name="theme-color" content="#F6F1E3">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://moimo4u-ops.github.io/ohaeng-calculator/garden/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="사주식물 | 오행정원사">
+<meta property="og:title" content="오행 정원, 내 기운에 맞는 식물 키우기 | 사주식물">
+<meta property="og:description" content="식물을 골라 물 주고 돌보는 5분 게임이에요. 설치와 가입 없이 바로 할 수 있어요.">
+<meta property="og:url" content="https://moimo4u-ops.github.io/ohaeng-calculator/garden/">
+<meta property="og:image" content="https://moimo4u-ops.github.io/ohaeng-calculator/garden/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="오행 정원">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home" hidden>
+  <header class="top">
+    <h1>오행 정원</h1>
+    <p>사주는 재미로, 식물은 제대로! 마음 가는 기운의 식물을 골라 키워 보세요.</p>
+    <p class="links"><a href="https://moimo4u-ops.github.io/ohaeng-calculator/" target="_blank" rel="noopener">내 오행 확인하기</a><button type="button" class="link" data-act="install">바탕화면에 추가</button></p>
+  </header>
+  <div id="shelf"></div>
+  <footer>
+    <p id="count"></p>
+    <p>기록은 이 기기의 브라우저에만 저장돼요. 인터넷 사용 기록을 지우면 함께 사라져요.</p>
+    <p><a class="blog" href="https://blog.naver.com/ohaenggarden" target="_blank" rel="noopener">오행정원사 블로그에서 식물 이야기 더 보기</a></p>
+  </footer>
+</main>
+
+<main id="play" hidden>
+  <div id="scene">
+    <div id="room"></div><div id="plant"></div><div id="fx" aria-hidden="true"></div>
+    <div class="bar"><button type="button" data-act="home">내 정원</button><button type="button" data-act="install">바탕화면에 추가</button></div>
+  </div>
+  <section id="panel">
+    <p class="plate"><b id="pname"></b><span id="pday"></span></p>
+    <div class="meters">
+      <div><span>자람</span><i><b id="mg"></b></i><em id="tg"></em></div>
+      <div><span>싱싱함</span><i><b id="mh"></b></i><em id="th"></em></div>
+    </div>
+    <p id="say" aria-live="polite"></p>
+    <div id="care"></div>
+  </section>
+</main>
+<dialog id="dlg"></dialog>
+<script src="plants.js"></script>
+<script src="rules.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
